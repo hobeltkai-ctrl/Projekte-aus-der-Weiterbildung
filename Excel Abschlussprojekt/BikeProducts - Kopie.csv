@@ -1,0 +1,131 @@
+Product,Sub_Category,Product_Category,Unit_Cost,Unit_Price
+Hitch Rack - 4-Bike,Bike Racks,Accessories,45.0,120
+All-Purpose Bike Stand,Bike Stands,Accessories,59.0,159
+Mountain Bottle Cage,Bottles and Cages,Accessories,4.0,10
+Water Bottle - 30 oz.,Bottles and Cages,Accessories,2.0,5
+Road Bottle Cage,Bottles and Cages,Accessories,3.0,9
+AWC Logo Cap,Caps,Clothing,7.0,9
+Bike Wash - Dissolver,Cleaners,Accessories,3.0,8
+Fender Set - Mountain,Fenders,Accessories,8.0,22
+"Half-Finger Gloves, L",Gloves,Clothing,9.0,24
+"Half-Finger Gloves, M",Gloves,Clothing,9.0,24
+"Half-Finger Gloves, S",Gloves,Clothing,9.0,24
+"Sport-100 Helmet, Black",Helmets,Accessories,13.0,35
+"Sport-100 Helmet, Red",Helmets,Accessories,13.0,35
+"Sport-100 Helmet, Blue",Helmets,Accessories,13.0,35
+Hydration Pack - 70 oz.,Hydration Packs,Accessories,21.0,55
+"Short-Sleeve Classic Jersey, XL",Jerseys,Clothing,42.0,54
+"Short-Sleeve Classic Jersey, L",Jerseys,Clothing,42.0,54
+"Short-Sleeve Classic Jersey, M",Jerseys,Clothing,42.0,54
+"Short-Sleeve Classic Jersey, S",Jerseys,Clothing,42.0,54
+"Long-Sleeve Logo Jersey, M",Jerseys,Clothing,38.0,50
+"Long-Sleeve Logo Jersey, XL",Jerseys,Clothing,38.0,50
+"Long-Sleeve Logo Jersey, L",Jerseys,Clothing,38.0,50
+"Long-Sleeve Logo Jersey, S",Jerseys,Clothing,38.0,50
+"Mountain-100 Silver, 38",Mountain Bikes,Bikes,1912.0,3400
+"Mountain-100 Silver, 44",Mountain Bikes,Bikes,1912.0,3400
+"Mountain-100 Black, 48",Mountain Bikes,Bikes,1898.0,3375
+"Mountain-100 Silver, 48",Mountain Bikes,Bikes,1912.0,3400
+"Mountain-100 Black, 38",Mountain Bikes,Bikes,1898.0,3375
+"Mountain-200 Silver, 38",Mountain Bikes,Bikes,1266.0,2320
+"Mountain-100 Black, 44",Mountain Bikes,Bikes,1898.0,3375
+"Mountain-100 Silver, 42",Mountain Bikes,Bikes,1912.0,3400
+"Mountain-200 Black, 46",Mountain Bikes,Bikes,1252.0,2295
+"Mountain-200 Silver, 42",Mountain Bikes,Bikes,1266.0,2320
+"Mountain-200 Silver, 46",Mountain Bikes,Bikes,1266.0,2320
+"Mountain-200 Black, 38",Mountain Bikes,Bikes,1252.0,2295
+"Mountain-100 Black, 42",Mountain Bikes,Bikes,1898.0,3375
+"Mountain-200 Black, 42",Mountain Bikes,Bikes,1252.0,2295
+"Mountain-400-W Silver, 46",Mountain Bikes,Bikes,420.0,769
+"Mountain-500 Silver, 40",Mountain Bikes,Bikes,308.0,565
+"Mountain-500 Silver, 44",Mountain Bikes,Bikes,308.0,565
+"Mountain-500 Black, 48",Mountain Bikes,Bikes,295.0,540
+"Mountain-500 Black, 40",Mountain Bikes,Bikes,295.0,540
+"Mountain-400-W Silver, 42",Mountain Bikes,Bikes,420.0,769
+"Mountain-500 Silver, 52",Mountain Bikes,Bikes,308.0,565
+"Mountain-500 Black, 52",Mountain Bikes,Bikes,295.0,540
+"Mountain-500 Silver, 42",Mountain Bikes,Bikes,308.0,565
+"Mountain-500 Black, 44",Mountain Bikes,Bikes,295.0,540
+"Mountain-500 Silver, 48",Mountain Bikes,Bikes,308.0,565
+"Mountain-400-W Silver, 38",Mountain Bikes,Bikes,420.0,769
+"Mountain-400-W Silver, 40",Mountain Bikes,Bikes,420.0,769
+"Mountain-500 Black, 42",Mountain Bikes,Bikes,295.0,540
+"Road-150 Red, 48",Road Bikes,Bikes,2171.0,3578
+"Road-150 Red, 62",Road Bikes,Bikes,2171.0,3578
+"Road-750 Black, 48",Road Bikes,Bikes,344.0,540
+"Road-750 Black, 58",Road Bikes,Bikes,344.0,540
+"Road-750 Black, 52",Road Bikes,Bikes,344.0,540
+"Road-150 Red, 52",Road Bikes,Bikes,2171.0,3578
+"Road-150 Red, 44",Road Bikes,Bikes,2171.0,3578
+"Road-150 Red, 56",Road Bikes,Bikes,2171.0,3578
+"Road-750 Black, 44",Road Bikes,Bikes,344.0,540
+"Road-350-W Yellow, 40",Road Bikes,Bikes,1083.0,1701
+"Road-350-W Yellow, 42",Road Bikes,Bikes,1083.0,1701
+"Road-250 Black, 44",Road Bikes,Bikes,1555.0,2443
+"Road-250 Black, 48",Road Bikes,Bikes,1555.0,2443
+"Road-350-W Yellow, 48",Road Bikes,Bikes,1083.0,1701
+"Road-550-W Yellow, 44",Road Bikes,Bikes,713.0,1120
+"Road-550-W Yellow, 38",Road Bikes,Bikes,713.0,1120
+"Road-250 Black, 52",Road Bikes,Bikes,1555.0,2443
+"Road-550-W Yellow, 48",Road Bikes,Bikes,713.0,1120
+"Road-250 Red, 58",Road Bikes,Bikes,1555.0,2443
+"Road-250 Black, 58",Road Bikes,Bikes,1555.0,2443
+"Road-250 Red, 52",Road Bikes,Bikes,1519.0,2443
+"Road-250 Red, 48",Road Bikes,Bikes,1519.0,2443
+"Road-250 Red, 44",Road Bikes,Bikes,1519.0,2443
+"Road-550-W Yellow, 42",Road Bikes,Bikes,713.0,1120
+"Road-550-W Yellow, 40",Road Bikes,Bikes,713.0,1120
+"Road-650 Red, 48",Road Bikes,Bikes,487.0,783
+"Road-650 Red, 60",Road Bikes,Bikes,487.0,783
+"Road-650 Black, 48",Road Bikes,Bikes,487.0,783
+"Road-350-W Yellow, 44",Road Bikes,Bikes,1083.0,1701
+"Road-650 Red, 52",Road Bikes,Bikes,487.0,783
+"Road-650 Black, 44",Road Bikes,Bikes,487.0,783
+"Road-650 Red, 62",Road Bikes,Bikes,487.0,783
+"Road-650 Red, 58",Road Bikes,Bikes,487.0,783
+"Road-650 Black, 60",Road Bikes,Bikes,487.0,783
+"Road-650 Black, 58",Road Bikes,Bikes,487.0,783
+"Road-650 Black, 52",Road Bikes,Bikes,487.0,783
+"Road-650 Black, 62",Road Bikes,Bikes,487.0,783
+"Road-650 Red, 44",Road Bikes,Bikes,487.0,783
+"Women's Mountain Shorts, M",Shorts,Clothing,26.0,70
+"Women's Mountain Shorts, S",Shorts,Clothing,26.0,70
+"Women's Mountain Shorts, L",Shorts,Clothing,26.0,70
+"Racing Socks, L",Socks,Clothing,3.0,9
+"Racing Socks, M",Socks,Clothing,3.0,9
+Mountain Tire Tube,Tires and Tubes,Accessories,2.0,5
+Touring Tire Tube,Tires and Tubes,Accessories,2.0,5
+Patch Kit/8 Patches,Tires and Tubes,Accessories,1.0,2
+HL Mountain Tire,Tires and Tubes,Accessories,13.0,35
+LL Mountain Tire,Tires and Tubes,Accessories,9.0,25
+Road Tire Tube,Tires and Tubes,Accessories,1.0,4
+LL Road Tire,Tires and Tubes,Accessories,8.0,21
+Touring Tire,Tires and Tubes,Accessories,11.0,29
+ML Mountain Tire,Tires and Tubes,Accessories,11.0,30
+HL Road Tire,Tires and Tubes,Accessories,12.0,33
+ML Road Tire,Tires and Tubes,Accessories,9.0,25
+"Touring-1000 Yellow, 50",Touring Bikes,Bikes,1482.0,2384
+"Touring-1000 Blue, 46",Touring Bikes,Bikes,1482.0,2384
+"Touring-1000 Yellow, 60",Touring Bikes,Bikes,1482.0,2384
+"Touring-1000 Blue, 50",Touring Bikes,Bikes,1482.0,2384
+"Touring-3000 Yellow, 50",Touring Bikes,Bikes,461.0,742
+"Touring-3000 Blue, 54",Touring Bikes,Bikes,461.0,742
+"Touring-3000 Blue, 58",Touring Bikes,Bikes,461.0,742
+"Touring-3000 Yellow, 44",Touring Bikes,Bikes,461.0,742
+"Touring-3000 Yellow, 54",Touring Bikes,Bikes,461.0,742
+"Touring-3000 Blue, 62",Touring Bikes,Bikes,461.0,742
+"Touring-3000 Blue, 44",Touring Bikes,Bikes,461.0,742
+"Touring-1000 Blue, 54",Touring Bikes,Bikes,1482.0,2384
+"Touring-1000 Yellow, 46",Touring Bikes,Bikes,1482.0,2384
+"Touring-1000 Blue, 60",Touring Bikes,Bikes,1482.0,2384
+"Touring-3000 Yellow, 62",Touring Bikes,Bikes,461.0,742
+"Touring-1000 Yellow, 54",Touring Bikes,Bikes,1482.0,2384
+"Touring-2000 Blue, 54",Touring Bikes,Bikes,755.0,1215
+"Touring-3000 Blue, 50",Touring Bikes,Bikes,461.0,742
+"Touring-3000 Yellow, 58",Touring Bikes,Bikes,461.0,742
+"Touring-2000 Blue, 46",Touring Bikes,Bikes,755.0,1215
+"Touring-2000 Blue, 50",Touring Bikes,Bikes,755.0,1215
+"Touring-2000 Blue, 60",Touring Bikes,Bikes,755.0,1215
+"Classic Vest, L",Vests,Clothing,24.0,64
+"Classic Vest, M",Vests,Clothing,24.0,64
+"Classic Vest, S",Vests,Clothing,24.0,64
